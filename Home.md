@@ -4,7 +4,7 @@ GoGo is
 
 ### Table of Contents
 
-* System Inception 
+* [System Inception](https://github.com/DUCS-SE/GoGo/wiki/System-Inception)
 * Updated System Inception
 * Sprint 1
 
