@@ -76,3 +76,113 @@ Experience Rating Scale
 | Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology |
 | Moderate | Have used the technology in more than one class or have used it in some job |
 | Extensive | Have used the technology on a job |
+
+
+
+### Risk Analysis
+
+Risk Severity
+
+| ID | **Technical Risk** | **Description** | 
+| --- | --- | -- |
+| 1 | Technical Complexity | GoGo requires the integration of real-time features, which includes synchronizing data over the network, as well as maintaining a responsive user experience with real-time updates. (i.e. creating multiple boards at once) |
+| 2 | Data Security and Privacy | The product will involve collecting and managing the information of users, as well as sensitive data like payment information. This poses a significant data security and privacy risk, which means that GoGo will have to adhere to different data protection regulations (HIPAA, GDPR, etc.) |
+| 3 | Resource Constraint | The product faces a resource constraint from hosting the infrastructure, which can affect performance, scalability, and reliability |
+
+| ID | **Technical Risk Severity** | **Bus-Mkt** |  **Bus-Usrs** | **Bus-Val** |
+| --- | --- | -- | -- | -- |
+| 1 | Technical Complexity | M | H | H |
+| 2 | Data Security and Privacy | H | H | H |
+| 3 | Resource Constraint | H | M | H |
+
+
+| ID | **Business Risk** | **Description** | 
+| --- | --- | -- |
+| 1 | Market Competition and Advertising | GoGo has a significant amount of market competition that can cause challenges in making the application profitable. As a result, advertisement will be a risk as if it is not well done the product may not sell as well as its competition |
+| 2 | The GoGo app fails to fulfill the criteria set out in its advertising | As detailed above, advertising will be an important factor in GoGo’s success. If it fails to fulfill each promise made in early advertising, that will severely impact the app’s reputation  with its target audience |
+| 3 | System changes cause unplanned interruption of GoGo App operation | Since a large part of GoGo relies on other systems (mainly OpenAI for its AI features), changes or failures of these systems will severely impact the usability of the app and therefore negatively impact its perception by the target audience |
+
+
+
+| ID | **Business Risk Severity** | **Bus-Mkt** |  **Bus-Usrs** | **Bus-Val** |
+| --- | --- | -- | -- | -- |
+| 1 | Market Competition and Advertising | H | L | H |
+| 2 | The GoGo app fails to fulfill the criteria set out in its advertising | H | M | H |
+| 3 | System changes cause unplanned interruption of GoGo App operation | H | M | H |
+
+
+Business Goal 
+
+| ID | **Business Goal** |
+| -- | -- |
+| Bus-Mkt | Develop an easy to use project management tool |
+| Bus-Usrs | Be a user-friendly comprehensive management tool |
+| Bus-Val | Increase value by giving it uniques features |
+
+
+Risk Mitigation Plan 
+
+| **ID** | **Risk** | **Mitigation Action** |
+| -- | -- | -- |
+| 1 | Technical Complexity | Make thorough research before developing the software. We will also develop a strategy to ensure that this research is conducted in a cost efficient manner and distributed to all team members so that everyone has the information needed. Furthermore, we will develop a plan for training our employees to work with the complex systems required for development. We will additionally focus on requirements and design before implementation in order to provide a solid foundation for our development and ensure that there are no gaps in our skills and knowledge for what is needed in development. |
+| 2 | Resource Constraint | Make a deeply studied calculated allocation of resources before the implementation of the software design. This can be done using a good effort estimate and an assessment of what skills will need to be learned prior to development. |
+| 3 | Data Security and Privacy | We will also include in our technical plan (detailed above) time for creating a secure method of storing and retrieving user information. This can be done by following data protection and privacy laws/rules in our development of the application. Communicating with the whole team will furthermore be an important factor in this as it will allow a good flow between team members to ensure that all parts of the application work together securely and have no weaknesses. |
+| 4 | Market competition and advertising | Make an in-depth market research to create the best branding strategy. This strategy will likely include advertisement of our unique features (such as our AI) and a heavy emphasis on how our product combines and improves upon many features from the market competition. The focus will be to demonstrate why our product is an improvement on what you might see elsewhere. We will also take opportunities in gaps in the market to fill a niche with our product and gain attention from our intended market audience. |
+| 5 | The GoGo app fails to fulfill the criteria set out in its advertising | In order to ensure that there is no accidental false advertising, we will focus all of our advertising around the most essential features of the app. This way, all features shown are ensured to be in the app as they are core features that the app can’t function without. For secondary features, we can do another batch of advertisement once those features have been implemented. |
+| 6 | System changes cause unplanned interruption of GoGo App operation | The app will use backup functions to ensure that the app still works with limited functionality in the case that system changes from outside sources impact the app’s usability. This way, while it may still be negatively impacted, the app does not go down in the case of unplanned interruptions. |
+
+
+
+###Effort Estimate 
+
+Nominal Effort Calculation
+
+| **Screen Report** | **Complexity** | **Obj Points** | **Notes** |
+| -- | -- | -- | -- |
+| Login | Simple | 1 | A simple login screen with a field for the user to enter their login information |
+| View List of Boards | Simple | 1 | Screen will be constructed by pulling the list of the user’s existing boards |
+| Edit Boards | Medium | 2 | A screen that can be accessed from the board list screen that allows them to view and edit a board |
+| **Subscreens for Edit Board** |  |
+| Chatbot | Medium | 2 | A sub-menu that can be viewed while working on the board. Fairly simple, but will require OpenAI integration |
+| Inspirational Quotes | Simple | 1 | A small menu on the screen to generate inspirational quotes |
+| Add Themes | Medium | 2 | A sub-menu that displays a list of themes. Displaying them will be easy, but applying them to boards will require a bit more effort |
+| Tasks and Timers | Simple | 1 |  A submenu to allow users to set new tasks and start timers |
+| Export Board | Medium | 2 | Export your board as a pdf, png, or jpg |
+| Board Text | Simple | 1 | Add small amounts of text to your boards. Will need to display text afterwards |
+| Board Images | Simple | 1 | Add images to your boards |
+| **Subscreens for List of Boards** |  |
+| Help Menu | Simple | 1 | Be able to view a menu with instructions for contacting GoGo support |
+| Create Board | Simple | 1 | A button that will pull up a subscreen with the options for adding a new board that is blank or has a preset forma |
+| Screen total |  |  | Total object points for the screens | 
+| **3GL Components** | | 
+| OpenAI Integration for Application | 1 | 15 | OpenAI integration for use in the Chatbot |
+| Server Components | 2@10 | 20 | Server-side scripts for managing mobile interactions & board data |
+| 3GL Total |  | 35 | Total object points for the 3GL Modules |
+| Total Object Points |  | 51 | Total Object Points for the project |
+
+
+Effort Estimate
+
+Assumptions
+
+   * Productivity (PROD)
+       * PROD estimate is nominal (13)
+       * Justification: experience with some technologies and methods in the technology plan
+   * Little/no code reuse is anticipated so Adjusted Effort = Nominal Effort(NOP) = 51 object points
+   * Effort Estimate in person months (PM)
+       * Effort(PM) = 51/13 = 3.92 person months
+   * Effort in Calendar Schedule
+       * 3 authors @ 12 hours per week
+       * 144 (36x4) hours per month on the project
+       * 4.57 months (140 hours/person month x 3.92 person month)/ 120 hours/month
+
+
+
+### Initial Architecture 
+
+
+
+
+
+
+
