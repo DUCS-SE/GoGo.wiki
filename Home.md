@@ -1,6 +1,6 @@
 ### Project Description
 
-GoGo is 
+GoGo is a project management application that organizes tasks, deadlines, and project inspirations into a user-friendly software.
 
 ### Table of Contents
 
