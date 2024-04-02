@@ -1,6 +1,7 @@
 ### Project Description
 
 GoGo is a project management application that organizes tasks, deadlines, and project inspirations into a user-friendly software.
+
 The creation of GoGo is motivated by the increasingly complicated demands of modern business and personal projects. In today's fastly growing internet-based work environment, individuals and teams often face challenges such as organizing multiple tasks and coordinating with team members remotely. GoGo aims to address these challenges by providing users with a wide-ranging solution for task planning, tracking, and effective execution. 
 
 ### Table of Contents
