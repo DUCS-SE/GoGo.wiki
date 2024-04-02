@@ -89,11 +89,14 @@ Risk Severity
 | 2 | Data Security and Privacy | The product will involve collecting and managing the information of users, as well as sensitive data like payment information. This poses a significant data security and privacy risk, which means that GoGo will have to adhere to different data protection regulations (HIPAA, GDPR, etc.) |
 | 3 | Resource Constraint | The product faces a resource constraint from hosting the infrastructure, which can affect performance, scalability, and reliability |
 
+
+
 | ID | **Technical Risk Severity** | **Bus-Mkt** |  **Bus-Usrs** | **Bus-Val** |
 | --- | --- | -- | -- | -- |
 | 1 | Technical Complexity | M | H | H |
 | 2 | Data Security and Privacy | H | H | H |
 | 3 | Resource Constraint | H | M | H |
+
 
 
 | ID | **Business Risk** | **Description** | 
@@ -111,13 +114,14 @@ Risk Severity
 | 3 | System changes cause unplanned interruption of GoGo App operation | H | M | H |
 
 
-Business Goal 
+**Business Goal**
 
 | ID | **Business Goal** |
 | -- | -- |
 | Bus-Mkt | Develop an easy to use project management tool |
 | Bus-Usrs | Be a user-friendly comprehensive management tool |
 | Bus-Val | Increase value by giving it uniques features |
+
 
 
 Risk Mitigation Plan 
@@ -133,7 +137,7 @@ Risk Mitigation Plan
 
 
 
-###Effort Estimate 
+### Effort Estimate 
 
 Nominal Effort Calculation
 
