@@ -7,13 +7,6 @@ The creation of GoGo is motivated by the increasingly complicated demands of mod
 ### Table of Contents
 
 * [System Inception](https://github.com/DUCS-SE/GoGo/wiki/System-Inception)
-### System Inception
-
-* [Requirement Model](https://github.com/DUCS-SE/GoGo/wiki/System-Inception/Requirement-model)
-* [Technology Plan](https://github.com/DUCS-SE/GoGo/wiki/System-Inception/Technology-plan)
-* [Risk Analysis](https://github.com/DUCS-SE/GoGo/wiki/System-Inception/Risk-analysis)
-* [Effort estimate](https://github.com/DUCS-SE/GoGo/wiki/System-Inception/Effort-estimate)
-* [Initial Architecture](https://github.com/DUCS-SE/GoGo/wiki/System-Inception/Initial-arch)
 * [Updated System Inception](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception)
 * Sprint 1
 
