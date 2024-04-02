@@ -1,9 +1,18 @@
 
 ### Requirements Model
 
+
+Product Users
+
+| **User** | **Description** |
+| --- | --- |
+| Normal user  | These users have created a GoGo account and can use it to create a limited number of boards and use most features of the app |
+| Paid (Platinum) user  | A platinum user is someone who is paying money for a platinum account in order to unlock more features, such as infinite boards they can create and more features within the app |
+
+
 Backlog
 
-| Label | User Story |
+| **Label** | **User Story** |
 | --- | --- |
 | Create a board | As a user with an account I want to be able to easily create new boards to use in the app. |
 | Create unlimited boards | As a Platinum user with an account I want to be able to create unlimited boards, unlike the usual ten you can make as a non–paying user. |
@@ -27,10 +36,43 @@ Backlog
 | View boards easily | As a user with an account I want to be able to easily find and manage my existing boards so I can access and edit them when I need to. |
 
 
-
 Use Case Diagram
  
 The following diagram provides a graphical depiction of the GoGo App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a blue background, and security requirements are represented using a yellow background.
 
 [Use Case Diagram](https://keep.google.com/u/0/media/v2/1YnNwWaJxwuG3QQlziheXnz21eCxsuvUe4hSs-ANBxL5SPubH59jxAendLM33v5c/1qcwy2kYKsT3LGA3KzdCryG6eXi28EsdYfIANZjYjCb3i0wLy8tDSpgCCAZjWnUE?accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Caudio%2Faac&sz=754) 
 
+
+
+### Technology Plan 
+
+| **Technology** | **Experience Rating** |
+| --- | --- |
+| **Application and Web Development** |  |
+| Java  | Extensive |
+| Swift  | None |
+| HTML 5  | Moderate |
+| JavaScript  | Moderate |
+| JQuery  | Moderate |
+| BootStrap Framework  | Tutorial |
+| Iconic Framework  | None |
+| **Web Server Scripting**  | |
+| Node.js  | Small scale |
+| PHP  | Small scale |
+| **AI**  |  |
+| OpenAI Integration  | Small scale |
+| **Phone App Technologies**  |  |
+| iOS  | Moderate |
+| Android  | Small scale |
+| React Native  | Small scale |
+
+
+Experience Rating Scale
+
+| **Rating Value** | **Description** |
+| --- | --- |
+| None | No experience using technology |
+| Tutorial | Have worked through tutorials on the technology or have used the technology in a class |
+| Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology |
+| Moderate | Have used the technology in more than one class or have used it in some job |
+| Extensive | Have used the technology on a job |
