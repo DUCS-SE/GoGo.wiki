@@ -1,8 +1,19 @@
+# GoGo - Updated System Inception Model
+This page presents the revisions and updates that resulted from the retrospective analysis done prior to Sprint 1. This will expand on the features in the requirements model and the risk analysis sections.
 
-### Requirements Model
+* [Updated System Inception](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception)
+  * [Requirements Model](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception#requirements-model)
+  * [Technology Plan](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception#technology-plan)
+  * [Risk Analysis](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception#risk-analysis)
+  * [Effort Estimate](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception#effort-estimate)
+  * [Initial Architecture](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception#initial-architecture)
 
 
-Backlog
+
+## Requirements Model
+
+
+### Backlog
 
 | **Label** | **User Story** |
 | --- | --- |
