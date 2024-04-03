@@ -32,7 +32,7 @@ Revised Use Case Diagram
  
 The following diagram provides a graphical depiction of the GoGo App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a blue background, and security requirements are represented using a yellow background.
 
-[Use Case Diagram](https://keep.google.com/u/0/media/v2/1YnNwWaJxwuG3QQlziheXnz21eCxsuvUe4hSs-ANBxL5SPubH59jxAendLM33v5c/1qcwy2kYKsT3LGA3KzdCryG6eXi28EsdYfIANZjYjCb3i0wLy8tDSpgCCAZjWnUE?accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Caudio%2Faac&sz=754) 
+![](https://github.com/DUCS-SE/GoGo/blob/main/Use_Case_Diagram_Update.png)
 
 Actor Details 
 
@@ -128,8 +128,7 @@ Risk Mitigation Plan
 
 | **ID** | **Risk** | **Mitigation Action** |
 | -- | -- | -- |
-| 1 | Technical Complexity | Make thorough research before developing the software. We will also develop a strategy to ensure that this research is conducted in a cost efficient manner and distributed to all team members so that everyone has the information needed. Furthermore, we will develop a plan for training our employees to work with the complex systems required for development.             
-Conduct a comprehensive analysis of the APIs and protocols used by target task management systems to understand their functionalities, limitations, and compatibility requirements upfront. |
+| 1 | Technical Complexity | Make thorough research before developing the software. We will also develop a strategy to ensure that this research is conducted in a cost efficient manner and distributed to all team members so that everyone has the information needed. Furthermore, we will develop a plan for training our employees to work with the complex systems required for development. Conducting a comprehensive analysis of the APIs and protocols used by target task management systems to understand their functionalities, limitations, and compatibility requirements upfront. |
 | 2 | Resource Constraint | Define resource management policies and constraints to enforce resource usage limits and prevent resource exhaustion or contention. Implement adaptive resource allocation strategies to dynamically adjust resource utilization based on workload characteristics, user demand, and system constraints to optimize resource utilization and maximize program efficiency. |
 | 3 | Data Security and Privacy | Integrate robust security mechanisms, such as authentication, encryption, and access control, into the program's architecture from the outset. Follow industry best practices and compliance standards to mitigate security risks effectively and safeguard user data against unauthorized access or malicious attacks. |
 | 4 | Market competition and advertising | Make an in-depth market research to create the best branding strategy. This strategy will likely include advertisement of our unique features (such as our AI) and a heavy emphasis on how our product combines and improves upon many features from the market competition. The focus will be to demonstrate why our product is an improvement on what you might see elsewhere. We will also take opportunities in gaps in the market to fill a niche with our product and gain attention from our intended market audience. |
@@ -189,7 +188,7 @@ Assumptions
 
 The Initial Architecture has not changed, but is included for completeness.
 
-
+![](https://github.com/DUCS-SE/GoGo/blob/main/Old_System_Inception_Initital_Architecture.png)
 
 
 
