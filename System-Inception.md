@@ -184,7 +184,7 @@ Assumptions
 
 ### Initial Architecture 
 
-
+![](https://github.com/DUCS-SE/GoGo/blob/main/Old_System_Inception_Initital_Architecture.png)
 
 
 
