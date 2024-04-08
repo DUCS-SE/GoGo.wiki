@@ -19,6 +19,7 @@
 | Encrypt Personal Information | As a user with an account I would like the username and password I enter to be encrypted when I create or login to my account so that I can be certain that the integrity of my data is maintained.| 
 
 #### Use Case Model
+![](https://github.com/DUCS-SE/GoGo/blob/main/Use_Case_Model_Sprint_1_Inception.png)
 
 #### Actor Details
 | **Actor** | **Description** |
@@ -62,3 +63,4 @@ Experience Rating Scale
 
 
 ### Architecture for Sprint 1
+![](https://github.com/DUCS-SE/GoGo/blob/main/SE-Initial-Architecture-Sprint1.png)
