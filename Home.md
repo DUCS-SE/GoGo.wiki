@@ -9,6 +9,7 @@ The creation of GoGo is motivated by the increasingly complicated demands of mod
 * [System Inception](https://github.com/DUCS-SE/GoGo/wiki/System-Inception)
 * [Updated System Inception](https://github.com/DUCS-SE/GoGo/wiki/Updated-System-Inception)
 * Sprint 1
+* [Sprint 1 Inception](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception)
 
 
 
