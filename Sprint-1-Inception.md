@@ -34,6 +34,21 @@
 
 
 ### Technology Plan
+| **Technology** | **Experience Rating** |
+| --- | --- |
+**Application and Web Development:**
+| Java | Extensive | 
+| HTML 5| Moderate| 
+| Javascript| Moderate| 
+| JQuery| Moderate | 
+| BootStrap Framework| Tutorial| 
+**Web Server Scripting**
+| Node.js| Small scale| 
+**Phone App Technologies**
+| iOS| Moderate| 
+| Android| Small scale| 
+| React Native| Small scale| 
+
 
 
 ### Risk Analysis
