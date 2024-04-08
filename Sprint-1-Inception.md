@@ -63,4 +63,4 @@ Experience Rating Scale
 
 
 ### Architecture for Sprint 1
-![](https://github.com/DUCS-SE/GoGo/blob/main/SE-Initial-Architecture-Sprint1.png)
+![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_Sprint1.png)
