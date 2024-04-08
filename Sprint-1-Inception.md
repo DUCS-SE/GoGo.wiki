@@ -49,7 +49,14 @@
 | Android| Small scale| 
 | React Native| Small scale| 
 
-
+Experience Rating Scale
+| **Rating Value** | **Description** |
+| --- | --- |
+| None| No experience using technology.| 
+| Tutorial| Have worked through tutorials on the technology or have used the technology in a class.| 
+| Small Scale| Have completed a project for a class using the technology or completed a small program on your own to learn the technology.| 
+| Moderate| Have used the technology in more than one class or have used in some job.| 
+| Extensive| Have used the technology on a job.| 
 
 ### Risk Analysis
 
