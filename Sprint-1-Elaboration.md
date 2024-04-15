@@ -8,7 +8,7 @@ Sprint 1 of GoGo...
     * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#actor-details)
   * [Requirements Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#requirements-analysis)
       * [Login](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#login)
-        * [Object Analysis (Login)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#object-analysis-(login))
+        * [Object Analysis (Login)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#object-analysis)
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
     * [Elaboration Class Diagram](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#elaboration-class-diagram)
     * [Elaboration Architecture](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#elaboration-architecture)
@@ -32,7 +32,7 @@ Sprint 1 of GoGo...
 
 ### Requirements Analysis
 #### Login
-##### Object Analysis (Login)
+##### Object Analysis
 
 ### Design
 #### Elaboration Class Diagram
