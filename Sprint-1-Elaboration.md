@@ -1,3 +1,6 @@
+## GoGo - Sprint 1 Elaboration Model
+Sprint 1 of GoGo...
+
 * [GoGo - Sprint 1 Elaboration Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration)
   * [Requirements](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#requirements)
     * [Sprint Backlog](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#backlog)
