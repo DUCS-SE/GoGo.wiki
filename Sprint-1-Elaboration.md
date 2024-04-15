@@ -33,6 +33,7 @@ Sprint 1 of GoGo...
 ### Requirements Analysis
 #### Login
 ##### Object Analysis
+![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Sprint1_Elaboration_Object_Analysis.png)
 
 ### Design
 #### Elaboration Class Diagram
