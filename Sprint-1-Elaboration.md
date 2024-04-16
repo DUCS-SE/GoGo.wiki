@@ -55,3 +55,11 @@ After the completion of Sprint 1, the following functionality of the Login Use C
 If the username and password are invalid, the app will display an error message on the login screen
 
 #### Testing Methodology
+
+The development team will conduct an alpha test on both Android and iOS devices to ensure compatibility and to verify each of the listed login functionalities. Test cases will include verifying that:
+
+* User can navigate to login screen
+* User can enter username and password
+* Authenticated user is directed to the main app 
+* Unauthenticated user views error message on login page
+
