@@ -41,5 +41,17 @@ Sprint 1 of GoGo...
 ![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_Sprint1_Elaboration.png)
 
 ### Sprint 1 Acceptance Plan
+
 #### Functionality Tested
+
+Login Use Case
+
+After the completion of Sprint 1, the following functionality of the Login Use Case will be implemented:
+
+* The Login page will be displayed on GoGo App’s screen.
+* The user will be able to enter their username and password.
+* The information entered will be authenticated..
+* If the username and password are valid, the user will be authorized to use the GoGo App .
+If the username and password are invalid, the app will display an error message on the login screen
+
 #### Testing Methodology
