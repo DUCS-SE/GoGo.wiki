@@ -44,7 +44,7 @@ Sprint 1 of GoGo...
 
 #### Functionality Tested
 
-Login Use Case
+_Login Use Case_
 
 After the completion of Sprint 1, the following functionality of the Login Use Case will be implemented:
 
