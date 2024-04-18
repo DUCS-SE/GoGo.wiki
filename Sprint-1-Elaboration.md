@@ -37,6 +37,7 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
 
 ### Design
 #### Elaboration Class Diagram
+![](https://github.com/DUCS-SE/GoGo/blob/main/Sprint_1_Elaboration_Class_Diagram.png)
 #### Elaboration Architecture
 ![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_Sprint1_Elaboration.png)
 
