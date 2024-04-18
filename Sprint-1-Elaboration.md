@@ -23,7 +23,7 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
 | Login | As a user with an account I want to be able to login to GoGo.| 
 
 #### Use Case Model
-![](https://github.com/DUCS-SE/GoGo/blob/main/Use_Case_Model_Sprint_1_Inception.png)
+![](https://github.com/DUCS-SE/GoGo/blob/main/Use_Case_Model_Sprint_1_Elaboration.png)
 
 #### Actor Details
 | **Actor** | **Description** |
