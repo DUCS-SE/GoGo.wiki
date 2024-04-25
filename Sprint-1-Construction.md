@@ -31,4 +31,7 @@
 #### Component and Deployment Design (Decomposition)
 
 ### Test Planning
-
+Add the following:
+  1. Unit Test Plan
+  2. Integration Test Plan
+  3. Acceptance Test Plan (Update of previous plan)
