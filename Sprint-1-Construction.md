@@ -32,7 +32,7 @@
 #### Class Design 
 #### User Interface Design
 #### Data Design
-![](https://github.com/DUCS-SE/GoGo/blob/main/Use_Case_Model_Sprint_1_construction.png)
+![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_Sprint1_construction_data_design.png)
 #### Component and Deployment Design
 
 ### Test Planning
