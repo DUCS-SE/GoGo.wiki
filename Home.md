@@ -11,6 +11,8 @@ The creation of GoGo is motivated by the increasingly complicated demands of mod
 * Sprint 1
   * [Sprint 1 Inception](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception)
   * [Sprint 1 Elaboration](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration)
+  * [Sprint 1 Elaboration](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction)
+
 
 
 
