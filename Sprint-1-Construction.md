@@ -3,9 +3,9 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
 
 * [GoGo - Sprint 1 Elaboration Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration)
   * [Requirements](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#requirements)
-    * [Sprint Backlog](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#backlog)
-    * [Use Case Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#use-case-model)
-    * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#actor-details)
+    * [Sprint Backlog](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#backlog)
+    * [Use Case Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#use-case-model)
+    * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#actor-details)
 
 ### Requirements
 #### Backlog
