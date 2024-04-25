@@ -8,6 +8,10 @@
     * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#actor-details)
     * [Login Construction Scenario](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#login-Construction-Scenario)
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
+    * [Class Design (Static Structural Design)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#class-design)
+    * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
+    * [Data Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#data-design)
+    * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
   * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#test-planning)
 
 ### Requirements
@@ -25,10 +29,10 @@
 | User |These users have created a GoGo account| 
 
 ### Design
-#### Class Design (Static Structural Design)
+#### Class Design 
 #### User Interface Design
 #### Data Design
-#### Component and Deployment Design (Decomposition)
+#### Component and Deployment Design
 
 ### Test Planning
 Add the following:
