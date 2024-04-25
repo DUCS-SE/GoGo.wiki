@@ -26,7 +26,9 @@
 #### Actor Details
 | **Actor** | **Description** |
 | --- | --- |
-| User |These users have created a GoGo account| 
+| User |These users have created a GoGo account
+
+#### Login Construction Scenario
 
 ### Design
 #### Class Design 
