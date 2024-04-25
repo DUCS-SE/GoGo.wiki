@@ -12,7 +12,7 @@
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
     * [Data Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#data-design)
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
-  * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#test-planning)
+  * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#test-planning)
 
 ### Requirements
 #### Backlog
