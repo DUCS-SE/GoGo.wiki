@@ -6,6 +6,9 @@
     * [Sprint Backlog](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#backlog)
     * [Use Case Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#use-case-model)
     * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#actor-details)
+    * [Login Construction Scenario](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#login-Construction-Scenario)
+  * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
+  * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#test-planning)
 
 ### Requirements
 #### Backlog
@@ -20,3 +23,12 @@
 | **Actor** | **Description** |
 | --- | --- |
 | User |These users have created a GoGo account| 
+
+### Design
+#### Class Design (Static Structural Design)
+#### User Interface Design
+#### Data Design
+#### Component and Deployment Design (Decomposition)
+
+### Test Planning
+
