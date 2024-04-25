@@ -1,5 +1,5 @@
 ## GoGo - Sprint 1 Elaboration Model
-Sprint 1 of GoGo encompasses the implementation of a login page with the functionality required for a user to login. This functionality will allow us to begin development using ReactNative and create a basic database for storage of GoGo user's usernames and passwords that can be built on in later sprints. This page presents the Elaboration Model for the sprint.
+
 
 * [GoGo - Sprint 1 Elaboration Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration)
   * [Requirements](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#requirements)
