@@ -29,6 +29,7 @@
 | User |These users have created a GoGo account
 
 #### Login Construction Scenario
+![](https://github.com/DUCS-SE/GoGo/blob/main/Construction_Scenario_Sprint_1_Construction.png)
 
 ### Design
 #### Class Design 
