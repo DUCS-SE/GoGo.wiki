@@ -33,10 +33,13 @@
 
 ### Design
 #### Class Design 
+![](https://github.com/DUCS-SE/GoGo/blob/main/class_design.png)
+
 #### User Interface Design
 #### Data Design
-![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_sprint1_construction_data_design.png)
+![](https://github.com/DUCS-SE/GoGo/blob/main/data_design.png)
 #### Component and Deployment Design
+![](https://github.com/DUCS-SE/GoGo/blob/main/component_and_deployment_design.png)
 
 ### Test Planning
 Add the following:
