@@ -30,6 +30,14 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
 | --- | --- |
 | User |These users have created a GoGo account| 
 
+#### Abuse Cases
+| **Label** | **Abuse Case Story** |
+| --- | --- |
+| Access Database | As a server attacker, I want to access the database that stores users’ information so that I can access private data through the GoGo application.| 
+| Cross-Site Scripting Attack | As an XXS agent, I want to exploit the login fields to inject malicious scripts into the website through user input. | 
+| Send Script via a Reflected XXS Attack | As an XXS agent I would like to entice a GoGo user to use the system through a phishing email so that I can get them to execute a script by reflecting the script off the web server for the system. | 
+
+
 ### Requirements Analysis
 #### Login
 ##### Object Analysis
