@@ -6,7 +6,7 @@
     * [Abuse Cases](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#abuse-cases)
   * [Technology Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#technology-plan)
   * [Risk Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#risk-analysis)
-  
+  * [Effort Estimate](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#effort-estimate)
   * [Initial Architecture](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#architecture-for-sprint-1)
 
 
