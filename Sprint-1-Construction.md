@@ -10,7 +10,7 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
     * [Class Design (Static Structural Design)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#class-design)
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
-    * [Database Model](https://github.com/DUCS-SE/GoGo/blob/main/EER.pdf)
+    * [Database Model](https://github.com/DUCS-SE/GoGo/blob/main/EER.png)
     * [Data Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#data-design)
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
   * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#testing)
