@@ -12,12 +12,12 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
     * [Action Diagram](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#action_diagram)
       * [Access Database](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#access_database)
       * [Cross-Site Scripting Attack](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#xss_agent)
-
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
     * [Class Design (Static Structural Design)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#class-design)
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
     * [Database Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#database-model)
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
+  * [Implementation](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Implementation)
   * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#testing)
     * [Sprint 1 Acceptance Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Sprint-1-Acceptance-Plan)
     * [Unit Testing Guidelines](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#unit-testing-guidelines)
@@ -66,6 +66,22 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 ![](https://github.com/DUCS-SE/GoGo/blob/main/EER.png)
 #### Component and Deployment Design
 ![](https://github.com/DUCS-SE/GoGo/blob/main/component_and_deployment_design1.png)
+
+### Implementation
+#### Documentation
+
+#### Code Format
+
+
+#### Naming Conventions
+
+####Secure Coding Principles
+* Encrypt passwords stored in the database
+* Validate user inputs in login fields to encode and remove any potential malicious scripts injections
+* Avoid using global variables when possible
+* Conduct regular security assessments to identify and remediate security weaknesses in the database system
+* Use parameterized queries or prepared statements when interacting with the database to prevent SQL injection attacks
+
 
 ### Testing
 #### Sprint 1 Acceptance Plan
