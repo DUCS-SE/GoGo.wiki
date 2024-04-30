@@ -37,7 +37,6 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 | --- | --- |
 | Access Database | As a server attacker, I want to access the database that stores users’ information so that I can access private data through the GoGo application.| 
 | Cross-Site Scripting Attack | As an XXS agent, I want to exploit the login fields to inject malicious scripts into the website through user input. | 
-| Send Script via a Reflected XXS Attack | As an XXS agent I would like to entice a GoGo user to use the system through a phishing email so that I can get them to execute a script by reflecting the script off the web server for the system. | 
 
 
 #### Login Construction Scenario
