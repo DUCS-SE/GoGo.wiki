@@ -7,6 +7,12 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
     * [Use Case Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#use-case-model)
     * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#actor-details)
     * [Login Construction Scenario](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#login-Construction-Scenario)
+  * [Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#analysis)
+    * [Sequence Diagram](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#construction_scenario)
+    * [Action Diagram](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#action_diagram)
+      * [Access Database](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#access_database)
+      * [Cross-Site Scripting Attack](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#xss_agent)
+
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
     * [Class Design (Static Structural Design)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#class-design)
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
