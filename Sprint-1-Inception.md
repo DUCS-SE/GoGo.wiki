@@ -6,7 +6,6 @@
     * [Abuse Cases](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#abuse-cases)
   * [Technology Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#technology-plan)
   * [Risk Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#risk-analysis)
-  * [Effort Estimate](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#effort-estimate)
   * [Initial Architecture](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Inception#architecture-for-sprint-1)
 
 
@@ -66,20 +65,6 @@ Experience Rating Scale
 |Resource Constraint|Define resource management policies and constraints to enforce resource usage limits and prevent resource exhaustion or contention. Implement adaptive resource allocation strategies to dynamically adjust resource utilization based on workload characteristics, user demand, and system constraints to optimize resource utilization and maximize program efficiency.|
 |Data Security and Privacy |Integrate robust security mechanisms, such as authentication, encryption, and access control, into the program's architecture from the outset. Follow industry best practices and compliance standards to mitigate security risks effectively and safeguard user data against unauthorized access or malicious attacks.|
 |Security Weakness causes system failure|Deploy Architectural Risk Analysis during each phase and develop a penetration testing plan.|
-
-### Effort Estimate
-#### Assumptions
-
-* Productivity (PROD)
-      * PROD estimate is nominal (13)
-      * Justification: experience with some technologies and methods in the technology plan
-* Little/no code reuse is anticipated so Adjusted Effort = Nominal Effort(NOP) = 51 object points
-* Effort Estimate in person months (PM)
-      * Effort(PM) = 51/13 = 3.92 person months
-* Effort in Calendar Schedule
-      * 3 authors @ 12 hours per week
-      * 144 (36x4) hours per month on the project
-      * 4.57 months (140 hours/person month x 3.92 person month)/ 120 hours/month
 
 ### Architecture for Sprint 1
 ![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_Sprint1.png)
