@@ -75,7 +75,7 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 
 #### Naming Conventions
 
-####Secure Coding Principles
+#### Secure Coding Principles
 * Encrypt passwords stored in the database
 * Validate user inputs in login fields to encode and remove any potential malicious scripts injections
 * Avoid using global variables when possible
