@@ -1,4 +1,4 @@
-## GoGo - Sprint 1 Elaboration Model
+## GoGo - Sprint 1 Construction Model
 Sprint1 of the GoGo project encompasses adding a login screen to the app and implementing basic login functionality. This will allow us to begin exploring application development using ReactNative and utilizing various development tools. This page presents the Construction Model for the sprint.
 
 * [GoGo - Sprint 1 Elaboration Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration)
