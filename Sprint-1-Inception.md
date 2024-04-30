@@ -71,15 +71,15 @@ Experience Rating Scale
 #### Assumptions
 
 * 	Productivity (PROD)
-* *   PROD estimate is nominal (13)
-* *  Justification: experience with some technologies and methods in the technology plan
+  * PROD estimate is nominal (13)
+  * Justification: experience with some technologies and methods in the technology plan
 *   	Little/no code reuse is anticipated so Adjusted Effort = Nominal Effort(NOP) = 51 object points
 *  	Effort Estimate in person months (PM)
 * *  Effort(PM) = 51/13 = 3.92 person months
 *  	Effort in Calendar Schedule
-**    3 authors @ 12 hours per week
-**   144 (36x4) hours per month on the project
-* *   4.57 months (140 hours/person month x 3.92 person month)/ 120 hours/month
+  *    3 authors @ 12 hours per week
+  *   144 (36x4) hours per month on the project
+  *   4.57 months (140 hours/person month x 3.92 person month)/ 120 hours/month
 
 ### Architecture for Sprint 1
 ![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Initial_Architecture_Sprint1.png)
