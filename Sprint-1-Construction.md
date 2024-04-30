@@ -12,7 +12,7 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
     * [Data Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#data-design)
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
-  * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#test-planning)
+  * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#testing)
 
 ### Requirements
 #### Backlog
@@ -52,8 +52,26 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 #### Component and Deployment Design
 ![](https://github.com/DUCS-SE/GoGo/blob/main/component_and_deployment_design.png)
 
-### Test Planning
-Add the following:
-  1. Unit Test Plan
-  2. Integration Test Plan
-  3. Acceptance Test Plan (Update of previous plan)
+### Testing
+#### Sprint 1 Acceptance Plan
+
+##### Functionality Tested
+
+_Login Use Case_
+
+After the completion of Sprint 1, the following functionality of the Login Use Case will be implemented:
+
+* The Login page will be displayed on GoGo App’s screen.
+* The user will be able to enter their username and password.
+* The information entered will be authenticated..
+* If the username and password are valid, the user will be authorized to use the GoGo App .
+If the username and password are invalid, the app will display an error message on the login screen
+
+##### Testing Methodology
+
+The development team will conduct an alpha test on both Android and iOS devices to ensure compatibility and to verify each of the listed login functionalities. Test cases will include verifying that:
+
+* User can navigate to login screen
+* User can enter username and password
+* Authenticated user is directed to the main app 
+* Unauthenticated user views error message on login page
