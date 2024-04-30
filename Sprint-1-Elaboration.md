@@ -9,6 +9,9 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
   * [Requirements Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#requirements-analysis)
       * [Login](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#login)
         * [Object Analysis (Login)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#object-analysis)
+      * [Abuse Case](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#abuseCase-analysis)
+        *[Access Database](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#access_db)
+        *[Cross-site Scripting Attack](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#xss)
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
     * [Elaboration Class Diagram](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#elaboration-class-diagram)
     * [Elaboration Architecture](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#elaboration-architecture)
@@ -40,6 +43,10 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
 #### Login
 ##### Object Analysis
 ![](https://github.com/DUCS-SE/GoGo/blob/main/SE_Sprint1_Elaboration_Object_Analysis.png)
+### Abuse Case Analysis
+####Access Database
+![](https://github.com/DUCS-SE/GoGo/blob/main/activityDiagram_AccessDB.png)
+![](https://github.com/DUCS-SE/GoGo/blob/main/activityDiagram_XSS.png)
 
 ### Design
 #### Elaboration Class Diagram
