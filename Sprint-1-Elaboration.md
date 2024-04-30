@@ -8,7 +8,7 @@ Sprint 1 of GoGo encompasses the implementation of a login page with the functio
     * [Actor Details](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#actor-details)
   * [Requirements Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#requirements-analysis)
       * [Login](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#login)
-        * [Object Analysis (Login)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#object-analysis)
+        * [Object Analysis](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#object-analysis)
 
       * [Action Diagram (Abuse Cases)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#abuseCase-analysis)
         * [Access Database](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#access-db)
