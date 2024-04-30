@@ -14,9 +14,9 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
   * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#testing)
     * [Sprint 1 Acceptance Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Sprint-1-Acceptance-Plan)
-    * [Unit Testing Guidelines](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Sprint-1-Acceptance-Plan)
-    * [Integration Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Sprint-1-Acceptance-Plan)
-    * [Security Test Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Sprint-1-Acceptance-Plan)
+    * [Unit Testing Guidelines](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#unit-testing-guidelines)
+    * [Integration Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#integration-plan)
+    * [Security Test Plan](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Security-test)
 
 ### Requirements
 #### Backlog
