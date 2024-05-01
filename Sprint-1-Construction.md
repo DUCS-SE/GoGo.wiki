@@ -53,7 +53,6 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 ##### Cross-Site Scripting Diagram
 ![](https://github.com/DUCS-SE/GoGo/blob/main/activityDiagram_XSS.png)
 
-
 ### Design
 #### Class Design 
 ![](https://github.com/DUCS-SE/GoGo/blob/main/class_design.png)
@@ -76,7 +75,10 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 ![](https://github.com/DUCS-SE/GoGo/blob/main/development_model.png)
 
 #### Naming Conventions
-
+* Searchable: Function names should be easy for clients and developers to find using keywords or terms.
+* Consistent: Naming conventions should be consistent across the application
+* Avoid encodings: Don't use unnecessary encodings of data-types along with the variable name
+* Camelcase: use the camelcasing convention when naming functions for consistensy
 
 #### Secure Coding Principles
 * Encrypt passwords stored in the database
@@ -84,7 +86,6 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 * Avoid using global variables when possible
 * Conduct regular security assessments to identify and remediate security weaknesses in the database system
 * Use parameterized queries or prepared statements when interacting with the database to prevent SQL injection attacks
-
 
 ### Testing
 #### Sprint 1 Acceptance Plan
