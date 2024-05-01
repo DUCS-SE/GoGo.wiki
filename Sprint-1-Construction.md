@@ -16,7 +16,6 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
     * [Class Design (Static Structural Design)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#class-design)
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
     * [Database Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#database-model)
-    * [Development Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#development-model)
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
   * [Implementation](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Implementation)
   * [Test Planning](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#testing)
@@ -66,19 +65,18 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 #### Database Model
 ![](https://github.com/DUCS-SE/GoGo/blob/main/EER.png)
 
-#### Development Model
-![](https://github.com/DUCS-SE/GoGo/blob/main/development_model.png)
-
 #### Component and Deployment Design
 ![](https://github.com/DUCS-SE/GoGo/blob/main/component_and_deployment_design1.png)
 
 ### Implementation
 #### Documentation
 
-#### Code Format
 
+#### Code Format (Development Model)
+![](https://github.com/DUCS-SE/GoGo/blob/main/development_model.png)
 
 #### Naming Conventions
+
 
 #### Secure Coding Principles
 * Encrypt passwords stored in the database
