@@ -67,7 +67,7 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 ![](https://github.com/DUCS-SE/GoGo/blob/main/EER.png)
 
 #### Development Model
-![](https://github.com/DUCS-SE/GoGo/blob/main/development-model.png)
+![](https://github.com/DUCS-SE/GoGo/blob/main/development_model.png)
 
 #### Component and Deployment Design
 ![](https://github.com/DUCS-SE/GoGo/blob/main/component_and_deployment_design1.png)
