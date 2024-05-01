@@ -76,6 +76,11 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 
 
 #### Code Format 
+* Import statements are done at the top of the code
+* Export statements are at the end
+* Functions are declared at the top of the class
+* StyleSheets are at the bottom above the export statement
+* Router posts are done above the declaration of the functions they utilize
 
 #### Naming Conventions
 * Searchable: Function names should be easy for clients and developers to find using keywords or terms.
