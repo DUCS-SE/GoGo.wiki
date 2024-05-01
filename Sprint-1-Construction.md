@@ -15,6 +15,7 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
   * [Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Elaboration#design)
     * [Class Design (Static Structural Design)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#class-design)
     * [User Interface Design](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#user-interface-design)
+    * [Development Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#development-model)
     * [Database Model](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#database-model)
     * [Component and Deployment Design (Decomposition)](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Component-and-Deployment-Design)
   * [Implementation](https://github.com/DUCS-SE/GoGo/wiki/Sprint-1-Construction#Implementation)
@@ -64,6 +65,9 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 #### Database Model
 ![](https://github.com/DUCS-SE/GoGo/blob/main/EER.png)
 
+#### Development Model
+![](https://github.com/DUCS-SE/GoGo/blob/main/development_model.png)
+
 #### Component and Deployment Design
 ![](https://github.com/DUCS-SE/GoGo/blob/main/component_and_deployment_design1.png)
 
@@ -71,8 +75,7 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 #### Documentation
 
 
-#### Code Format (Development Model)
-![](https://github.com/DUCS-SE/GoGo/blob/main/development_model.png)
+#### Code Format 
 
 #### Naming Conventions
 * Searchable: Function names should be easy for clients and developers to find using keywords or terms.
