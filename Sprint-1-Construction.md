@@ -125,8 +125,55 @@ The development team will conduct an alpha test on both Android and iOS devices 
 
 #### Unit Testing Guidelines
 
+1. Write unit tests for each component of the login functionality, including:
+* Navigation to the login screen
+* Username and password input fields
+* Authentication of user inputs
+* Authorization of users
+* Error message display for unauthorized users
+
+2. Use a unit testing framework- JUnit for Android and XCTest for iOS
+3. Ensure each unit test is independent and does not rely on the state of other tests.
+4. Mock any dependencies or external services to isolate the unit being tested.
+5. Test both positive and negative scenarios.
+6. Run unit tests automatically as part of the build process to catch any regressions early.
+
 
 #### Integration Plan
 
+1. Unit Testing:
+* Developers will unit test individual functionality following the unit testing guidelines.
+
+2. Login Screen Integration:
+* Test the navigation to the login screen and the display of input fields.
+* Verify that the email and password fields accept inputs.
+
+3. Authentication Integration:
+* Integrate the authentication logic with the login screen.
+* Test the authentication process by entering valid and invalid inputs.
+* Ensure that valid inputs lead to successful authentication and invalid inputs display an error message.
+
+4. Authorization Integration:
+* Integrate the authorization logic with the authentication logic.
+* Test that authenticated users are directed to the main app screen.
+* Verify that unauthenticated users receive an error message on the login screen.
+
+5.  End-to-End Testing:
+* Test the complete login flow on both Android and iOS devices.
+
 
 #### Security Test Plan
+
+1. Security Code Review:
+* Conduct a thorough code review to ensure that secure coding practices are followed.
+* Verify that common security vulnerabilities, such as cross-site scripting (XSS) are properly mitigated.
+
+2. Input Validation:
+* Test for SQL injection vulnerabilities by entering malicious SQL statements in the username and password fields.
+* Verify that input validation properly sanitizes malicious inputs.
+
+3. Secure Communication:
+* Test that all communication between the app and the server is encrypted using secure protocols (e.g., HTTPS).
+* Verify that passwords are not transmitted in plain text.
+
+
