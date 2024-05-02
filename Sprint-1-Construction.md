@@ -49,6 +49,12 @@ Sprint1 of the GoGo project encompasses adding a login screen to the app and imp
 ### Analysis
 #### Sequence Diagram
 ![](https://github.com/DUCS-SE/GoGo/blob/main/Construction_Scenario_Sprint_1_Construction.png)
+#### Action Diagrams
+##### Access Database Diagram
+![](https://github.com/DUCS-SE/GoGo/blob/main/activityDiagram_AccessDB.png)
+##### Cross-Site Scripting Diagram
+![](https://github.com/DUCS-SE/GoGo/blob/main/activityDiagram_XSS.png)
+
 
  
 ### Design
